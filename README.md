@@ -18,4 +18,3 @@ The code provided in this repository covers the following major bioinformatic an
 If you use the code or data in this repository, please cite our paper:
 
 > Jianan Zhao, Xiaonan Liu, Huiyang Zhao, et al. "Integrating spatial transcriptomics and Mendelian randomization identifies candidate molecular regulators of endometrial cancer progression." *Cells* (2026). [Status: Under Review] 
-*(注：等你的文章正式发表出刊后，你可以把这里的状态替换为正式的 DOI 链接)*
